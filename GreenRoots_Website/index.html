@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GreenRoots | Home</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="GreenRoots Community Garden transforms urban spaces in Johannesburg through sustainable gardening, education, and community empowerment." />
+  <meta name="keywords" content="GreenRoots, community garden, Johannesburg, sustainability, urban farming, volunteering" />
+  <meta name="author" content="GreenRoots Community Garden" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="GreenRoots Community Garden" />
+  <meta property="og:description" content="Transforming Johannesburg one garden at a time. Learn how you can get involved!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/index.html" />
+  <meta property="og:image" content="https://yourdomain.com/images/logo.png" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "GreenRoots Community Garden",
+    "url": "https://yourdomain.com",
+    "logo": "https://yourdomain.com/images/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/greenroots",
+      "https://www.instagram.com/greenroots"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+27-11-234-5678",
+      "contactType": "Customer Support",
+      "areaServed": "ZA"
+    }
+  }
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <img src="images/logo.png" alt="GreenRoots Logo" class="logo" />
+      <button id="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle menu">☰</button>
+      <nav>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Our Projects</a></li>
+          <li><a href="news.html">News & Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Welcome to GreenRoots</h1>
+      <p>Growing a greener Johannesburg—one garden at a time.</p>
+      <a href="projects.html" class="cta-button">See Our Projects</a>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+      <h2>🌱 Our Mission</h2>
+      <p>GreenRoots empowers communities in Johannesburg through urban gardening, sustainable practices, and food education. Together, we transform unused spaces into vibrant gardens that nourish both people and the planet.</p>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <h2>💬 What Our Community Says</h2>
+      <blockquote>
+        “GreenRoots helped me start a garden in my backyard. Now I grow food for my family!”<br>
+        <cite>— Thandi, volunteer gardener</cite>
+      </blockquote>
+      <blockquote>
+        “Thanks to their compost workshop, our school now runs a full eco-program.”<br>
+        <cite>— Mr. Molefe, teacher</cite>
+      </blockquote>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta">
+      <h2>🌍 Get Involved</h2>
+      <p>Join our community of volunteers and help grow change from the ground up.</p>
+      <a href="contact.html" class="cta-button">Contact Us</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact us: <a href="mailto:info@greenroots.org">info@greenroots.org</a> | <a href="tel:+27112345678">+27 11 234 5678</a></p>
+    <p>&copy; <span id="year"></span> GreenRoots Community Garden</p>
+  </footer>
+
+  <!-- JavaScript for dynamic footer year and nav toggle -->
+  <script>
+    // Update year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menu toggle functionality
+    const toggleBtn = document.getElementById('menu-toggle');
+    const nav = document.getElementById('primary-navigation');
+
+    toggleBtn.addEventListener('click', () => {
+      const expanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+      toggleBtn.setAttribute('aria-expanded', !expanded);
+      nav.hidden = expanded;
+    });
+  </script>
+</body>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('primary-navigation');
+
+  toggle.addEventListener('click', () => {
+    const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', !isExpanded);
+    menu.classList.toggle('show');
+  });
+</script>
+</html>

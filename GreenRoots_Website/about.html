@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GreenRoots | About Us</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Learn about GreenRoots Community Garden, our mission to empower urban communities through sustainable gardening in Johannesburg." />
+  <meta name="keywords" content="GreenRoots, about us, community garden, sustainable gardening, Johannesburg, urban farming" />
+  <meta name="author" content="GreenRoots Community Garden" />
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="GreenRoots | About Us" />
+  <meta property="og:description" content="Learn about GreenRoots Community Garden and our mission to empower urban communities with sustainable gardening." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.greenroots.org/about.html" />
+  <meta property="og:image" content="https://www.greenroots.org/images/logo.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+
+</head>
+<body>
+  <!-- Skip link for screen reader / keyboard users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="header-container">
+      <img src="images/logo.png" alt="GreenRoots Logo" class="logo" />
+      <button id="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle menu">☰</button>
+      <nav>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Our Projects</a></li>
+          <li><a href="news.html">News & Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" role="main" tabindex="-1">
+    <h1>About GreenRoots Community Garden</h1>
+    
+    <section aria-labelledby="mission-heading">
+      <h2 id="mission-heading">Our Mission</h2>
+      <p>
+        At GreenRoots, we believe in empowering urban communities by creating sustainable, vibrant green spaces that bring people together. Our mission is to restore and maintain community gardens throughout Johannesburg, promoting food security, environmental awareness, and social cohesion.
+      </p>
+    </section>
+
+    <section aria-labelledby="history-heading">
+      <h2 id="history-heading">Our History</h2>
+      <p>
+        Founded in 2015, GreenRoots started as a small neighborhood initiative to transform vacant lots into flourishing gardens. Over the years, we’ve grown into a city-wide movement involving volunteers, local schools, and partners dedicated to sustainable urban living.
+      </p>
+    </section>
+
+    <section aria-labelledby="team-heading">
+      <h2 id="team-heading">Our Team</h2>
+      <p>
+        Our diverse team includes horticulturists, community organizers, educators, and passionate volunteers. Together, we plan, plant, and nurture gardens that inspire and empower.
+      </p>
+    </section>
+
+    <section aria-labelledby="involved-heading">
+      <h2 id="involved-heading">Get Involved</h2>
+      <p>
+        Whether you want to volunteer your time, donate resources, or simply learn more about urban gardening, there’s a place for you at GreenRoots. Join us in making Johannesburg greener, one garden at a time.
+      </p>
+      <a href="contact.html" class="button-link">Contact Us</a>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>
+      Contact us: <a href="mailto:info@greenroots.org">info@greenroots.org</a> | 
+      <a href="tel:+27112345678">+27 11 234 5678</a>
+    </p>
+    <p>&copy; <span id="year"></span> GreenRoots Community Garden</p>
+  </footer>
+
+  <script>
+    // Set dynamic year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle functionality
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('nav ul');
+
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true' || false;
+      menuToggle.setAttribute('aria-expanded', !expanded);
+      navMenu.classList.toggle('show');
+    });
+  </script>
+</body>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('primary-navigation');
+
+  toggle.addEventListener('click', () => {
+    const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', !isExpanded);
+    menu.classList.toggle('show');
+  });
+</script>
+</html>

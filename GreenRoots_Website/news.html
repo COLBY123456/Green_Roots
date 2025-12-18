@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GreenRoots | News & Events</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Stay updated with the latest news and upcoming events from GreenRoots Community Garden in Johannesburg." />
+  <meta name="keywords" content="GreenRoots, news, events, community garden, Johannesburg, sustainability, workshops" />
+  <meta name="author" content="GreenRoots Community Garden" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="GreenRoots News & Events" />
+  <meta property="og:description" content="Discover the latest community stories and gardening events happening at GreenRoots." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/news.html" />
+  <meta property="og:image" content="https://yourdomain.com/images/logo.png" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "GreenRoots Community Garden",
+    "url": "https://yourdomain.com",
+    "logo": "https://yourdomain.com/images/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/greenroots",
+      "https://www.instagram.com/greenroots"
+    ]
+  }
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <img src="images/logo.png" alt="GreenRoots Logo" class="logo" />
+      <button id="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle menu">☰</button>
+      <nav>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Our Projects</a></li>
+          <li><a href="news.html">News & Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <h1>News & Events</h1>
+    <p>Catch up on our latest updates, stories, and what's happening next at GreenRoots Community Garden.</p>
+
+    <!-- Latest News Section -->
+    <section class="news" aria-labelledby="news-heading">
+      <h2 id="news-heading">📰 Latest News</h2>
+
+      <article>
+        <h3>GreenRoots Wins Sustainability Award!</h3>
+        <p><strong>Date:</strong> 1 July 2025</p>
+        <p>We’re thrilled to announce that GreenRoots has received the Johannesburg Urban Sustainability Award for our impact on local food security and environmental education. Thank you to all our volunteers and supporters!</p>
+      </article>
+
+      <article>
+        <h3>New Compost Program Launch</h3>
+        <p><strong>Date:</strong> 16 June 2025</p>
+        <p>Our new community compost program is live! Households in Region D can now drop off organic waste at our Muldersdrift site. Let’s turn scraps into soil!</p>
+      </article>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="events" aria-labelledby="events-heading">
+      <h2 id="events-heading">📅 Upcoming Events</h2>
+
+      <article>
+        <h3>Urban Gardening Workshop</h3>
+        <p><strong>Date:</strong> 22 July 2025</p>
+        <p><strong>Location:</strong> GreenRoots Garden, Brixton</p>
+        <p>Learn how to grow herbs and vegetables in small spaces. Tools provided. All ages welcome. Free entry with RSVP.</p>
+      </article>
+
+      <article>
+        <h3>Community Harvest Festival</h3>
+        <p><strong>Date:</strong> 10 August 2025</p>
+        <p><strong>Location:</strong> GreenRoots Main Garden, Auckland Park</p>
+        <p>Celebrate the season with music, local food, garden tours, and fun for the whole family. Entry is free, donations welcome.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact us: <a href="mailto:info@greenroots.org">info@greenroots.org</a> | <a href="tel:+27112345678">+27 11 234 5678</a></p>
+    <p>&copy; <span id="year"></span> GreenRoots Community Garden</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Dynamic year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle navigation menu
+    const toggleBtn = document.getElementById('menu-toggle');
+    const nav = document.getElementById('primary-navigation');
+
+    toggleBtn.addEventListener('click', () => {
+      const expanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+      toggleBtn.setAttribute('aria-expanded', !expanded);
+      nav.hidden = expanded;
+    });
+  </script>
+</body>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('primary-navigation');
+
+  toggle.addEventListener('click', () => {
+    const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', !isExpanded);
+    menu.classList.toggle('show');
+  });
+</script>
+</html>

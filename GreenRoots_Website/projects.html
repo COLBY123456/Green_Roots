@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenRoots | Our Projects</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover the key projects run by GreenRoots Community Garden in Johannesburg to promote sustainability and community wellbeing." />
+  <meta name="keywords" content="GreenRoots, projects, community garden, urban farming, sustainability, Johannesburg" />
+  <meta name="author" content="GreenRoots Community Garden" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="GreenRoots Projects" />
+  <meta property="og:description" content="Explore our community-driven projects, including school gardens, composting, and urban farming." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com/projects.html" />
+  <meta property="og:image" content="https://yourdomain.com/images/logo.png" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "GreenRoots Community Garden",
+    "url": "https://yourdomain.com",
+    "logo": "https://yourdomain.com/images/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/greenroots",
+      "https://www.instagram.com/greenroots"
+    ]
+  }
+  </script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.ico" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <img src="images/logo.png" alt="GreenRoots Logo" class="logo" />
+      <button id="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle menu">☰</button>
+      <nav>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Our Projects</a></li>
+          <li><a href="news.html">News & Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <h1>Our Projects</h1>
+    <p>GreenRoots leads a variety of community-centered projects focused on sustainability, education, and food security in Johannesburg.</p>
+
+    <section class="project-list" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">🌱 Community Initiatives</h2>
+
+      <section>
+        <article>
+          <h3>Urban Farming Program</h3>
+          <img src="images/Urban-Farming-Program.jpg" alt="Volunteers working in an urban community farm">
+          <p>We transform vacant lots into productive gardens that supply fresh produce to local families and vendors. Over 20 sites are currently maintained by volunteers and residents.</p>
+        </article>
+      
+        <article>
+          <h3>School Gardens Initiative</h3>
+          <img src="images/School-Gardens-Initiative.jpg" alt="Students tending to a school vegetable garden">
+          <p>Partnering with local schools, we help students plant and maintain vegetable gardens while learning about environmental stewardship, nutrition, and food systems.</p>
+        </article>
+      
+        <article>
+          <h3>Community Composting Hubs</h3>
+          <img src="images/Community-Composting-Hubs.jpg" alt="Compost bins with community members learning about composting">
+          <p>Our compost hubs reduce landfill waste and produce healthy soil for all our gardens. Residents can drop off organic waste and learn how to compost at home.</p>
+        </article>
+      
+        <article>
+          <h3>Seed Exchange & Plant Drives</h3>
+          <img src="images/Seed-Exchange-Plant-Drives.jpg" alt="People exchanging plants and seeds at a community event">
+          <p>To promote biodiversity and access to gardening, we hold seasonal seed swaps and free plant giveaways. Bring a plant, take a plant!</p>
+        </article>
+      </section>
+      
+
+    <section aria-labelledby="impact-heading">
+      <h2 id="impact-heading">📊 Project Impact</h2>
+      <ul>
+        <li>🌍 24 active garden sites across Johannesburg</li>
+        <li>👩‍🌾 Over 200 volunteers engaged monthly</li>
+        <li>🏫 12 schools participating in gardening education</li>
+        <li>♻️ 15 tons of organic waste composted in 2024</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact us: <a href="mailto:info@greenroots.org">info@greenroots.org</a> | <a href="tel:+27112345678">+27 11 234 5678</a></p>
+    <p>&copy; <span id="year"></span> GreenRoots Community Garden</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Dynamic year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toggle nav menu
+    const toggleBtn = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('primary-navigation');
+
+    toggleBtn.addEventListener('click', () => {
+      const expanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+      toggleBtn.setAttribute('aria-expanded', !expanded);
+      navMenu.hidden = expanded;
+    });
+  </script>
+</body>
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('primary-navigation');
+
+  toggle.addEventListener('click', () => {
+    const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', !isExpanded);
+    menu.classList.toggle('show');
+  });
+</script>
+</html>
